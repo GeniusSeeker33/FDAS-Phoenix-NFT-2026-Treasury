@@ -1,0 +1,25 @@
+{
+  "name": "fdas-phoenix-nft-2026-treasury",
+  "version": "1.0.0",
+  "description": "NFT Creator for FDAS Phoenix Frozen Gold",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeniusSeeker33/FDAS-Phoenix-NFT-2026-Treasury.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GeniusSeeker33/FDAS-Phoenix-NFT-2026-Treasury/issues"
+  },
+  "homepage": "https://github.com/GeniusSeeker33/FDAS-Phoenix-NFT-2026-Treasury#readme",
+  "dependencies": {
+    "@hashgraph/sdk": "^2.79.0",
+    "dotenv": "^17.2.3"
+  }
+}
